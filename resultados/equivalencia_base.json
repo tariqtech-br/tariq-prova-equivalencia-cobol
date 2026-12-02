@@ -1,0 +1,26 @@
+{
+ "conjuntos": {
+  "contas": {
+   "registros_legado": 50,
+   "registros_moderno": 50,
+   "divergencias": 0
+  },
+  "saldos_categoria": {
+   "registros_legado": 100,
+   "registros_moderno": 100,
+   "divergencias": 0
+  },
+  "transacoes_lancadas": {
+   "registros_legado": 262,
+   "registros_moderno": 262,
+   "divergencias": 0
+  },
+  "rejeitos": {
+   "registros_legado": 38,
+   "registros_moderno": 38,
+   "divergencias": 0
+  }
+ },
+ "divergencias": [],
+ "equivalente": true
+}

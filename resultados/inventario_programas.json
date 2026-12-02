@@ -1,0 +1,819 @@
+[
+ {
+  "program": "CBACT01C",
+  "lines": 430,
+  "kind": "batch",
+  "copybooks": [
+   "CODATECN",
+   "CVACT01Y",
+   "OF"
+  ],
+  "files": [
+   "ACCTFILE-FILE->ACCTFILE",
+   "ARRY-FILE->ARRYFILE",
+   "OUT-FILE->OUTFILE",
+   "VBRC-FILE->VBRCFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD",
+   "COBDATFT"
+  ],
+  "xctl": [],
+  "paragraphs": 17
+ },
+ {
+  "program": "CBACT02C",
+  "lines": 178,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT02Y",
+   "OF"
+  ],
+  "files": [
+   "CARDFILE-FILE->CARDFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 6
+ },
+ {
+  "program": "CBACT03C",
+  "lines": 178,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT03Y",
+   "OF"
+  ],
+  "files": [
+   "XREFFILE-FILE->XREFFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 6
+ },
+ {
+  "program": "CBACT04C",
+  "lines": 652,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT01Y",
+   "CVACT03Y",
+   "CVTRA01Y",
+   "CVTRA02Y",
+   "CVTRA05Y",
+   "OF"
+  ],
+  "files": [
+   "ACCOUNT-FILE->ACCTFILE",
+   "DISCGRP-FILE->DISCGRP",
+   "TCATBAL-FILE->TCATBALF",
+   "TRANSACT-FILE->TRANSACT",
+   "XREF-FILE->XREFFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 23
+ },
+ {
+  "program": "CBCUS01C",
+  "lines": 178,
+  "kind": "batch",
+  "copybooks": [
+   "CVCUS01Y",
+   "OF"
+  ],
+  "files": [
+   "CUSTFILE-FILE->CUSTFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 6
+ },
+ {
+  "program": "CBEXPORT",
+  "lines": 582,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT01Y",
+   "CVACT02Y",
+   "CVACT03Y",
+   "CVCUS01Y",
+   "CVEXPORT",
+   "CVTRA05Y",
+   "OF"
+  ],
+  "files": [
+   "ACCOUNT-INPUT->ACCTFILE",
+   "CARD-INPUT->CARDFILE",
+   "CUSTOMER-INPUT->CUSTFILE",
+   "EXPORT-OUTPUT->EXPFILE",
+   "TRANSACTION-INPUT->TRANSACT",
+   "XREF-INPUT->XREFFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 22
+ },
+ {
+  "program": "CBIMPORT",
+  "lines": 487,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT01Y",
+   "CVACT02Y",
+   "CVACT03Y",
+   "CVCUS01Y",
+   "CVEXPORT",
+   "CVTRA05Y",
+   "OF"
+  ],
+  "files": [
+   "ACCOUNT-OUTPUT->ACCTOUT",
+   "CARD-OUTPUT->CARDOUT",
+   "CUSTOMER-OUTPUT->CUSTOUT",
+   "ERROR-OUTPUT->ERROUT",
+   "EXPORT-INPUT->EXPFILE",
+   "TRANSACTION-OUTPUT->TRNXOUT",
+   "XREF-OUTPUT->XREFOUT"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 17
+ },
+ {
+  "program": "CBSTM03A",
+  "lines": 924,
+  "kind": "batch",
+  "copybooks": [
+   "COSTM01",
+   "CUSTREC",
+   "CVACT01Y",
+   "CVACT03Y",
+   "OF"
+  ],
+  "files": [
+   "HTML-FILE->HTMLFILE",
+   "STMT-FILE->STMTFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CBSTM03B",
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 26
+ },
+ {
+  "program": "CBSTM03B",
+  "lines": 230,
+  "kind": "batch",
+  "copybooks": [
+   "OF"
+  ],
+  "files": [
+   "ACCT-FILE->ACCTFILE",
+   "CUST-FILE->CUSTFILE",
+   "TRNX-FILE->TRNXFILE",
+   "XREF-FILE->XREFFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [],
+  "xctl": [],
+  "paragraphs": 15
+ },
+ {
+  "program": "CBTRN01C",
+  "lines": 494,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT01Y",
+   "CVACT02Y",
+   "CVACT03Y",
+   "CVCUS01Y",
+   "CVTRA05Y",
+   "CVTRA06Y",
+   "OF"
+  ],
+  "files": [
+   "ACCOUNT-FILE->ACCTFILE",
+   "CARD-FILE->CARDFILE",
+   "CUSTOMER-FILE->CUSTFILE",
+   "DALYTRAN-FILE->DALYTRAN",
+   "TRANSACT-FILE->TRANFILE",
+   "XREF-FILE->XREFFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 19
+ },
+ {
+  "program": "CBTRN02C",
+  "lines": 731,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT01Y",
+   "CVACT03Y",
+   "CVTRA01Y",
+   "CVTRA05Y",
+   "CVTRA06Y",
+   "OF"
+  ],
+  "files": [
+   "ACCOUNT-FILE->ACCTFILE",
+   "DALYREJS-FILE->DALYREJS",
+   "DALYTRAN-FILE->DALYTRAN",
+   "TCATBAL-FILE->TCATBALF",
+   "TRANSACT-FILE->TRANFILE",
+   "XREF-FILE->XREFFILE"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 27
+ },
+ {
+  "program": "CBTRN03C",
+  "lines": 649,
+  "kind": "batch",
+  "copybooks": [
+   "CVACT03Y",
+   "CVTRA03Y",
+   "CVTRA04Y",
+   "CVTRA05Y",
+   "CVTRA07Y",
+   "OF"
+  ],
+  "files": [
+   "DATE-PARMS-FILE->DATEPARM",
+   "REPORT-FILE->TRANREPT",
+   "TRANCATG-FILE->TRANCATG",
+   "TRANSACT-FILE->TRANFILE",
+   "TRANTYPE-FILE->TRANTYPE",
+   "XREF-FILE->CARDXREF"
+  ],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "CEE3ABD"
+  ],
+  "xctl": [],
+  "paragraphs": 27
+ },
+ {
+  "program": "COACTUPC",
+  "lines": 4236,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COACTUP",
+   "COCOM01Y",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSLKPCDY",
+   "CSMSG01Y",
+   "CSMSG02Y",
+   "CSSETATY",
+   "CSUSR01Y",
+   "CSUTLDPY",
+   "CVACT01Y",
+   "CVACT03Y",
+   "CVCRD01Y",
+   "CVCUS01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF",
+   "REPLACING"
+  ],
+  "files": [],
+  "cics_calls": 17,
+  "cics_files": [
+   "LIT-ACCTFILENAME",
+   "LIT-CARDXREFNAME-ACCT-PATH",
+   "LIT-CUSTFILENAME"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 88
+ },
+ {
+  "program": "COACTVWC",
+  "lines": 941,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COACTVW",
+   "COCOM01Y",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSMSG02Y",
+   "CSUSR01Y",
+   "CVACT01Y",
+   "CVACT02Y",
+   "CVACT03Y",
+   "CVCRD01Y",
+   "CVCUS01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 15,
+  "cics_files": [
+   "LIT-ACCTFILENAME",
+   "LIT-CARDXREFNAME-ACCT-PATH",
+   "LIT-CUSTFILENAME"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 38
+ },
+ {
+  "program": "COADM01C",
+  "lines": 288,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COADM01",
+   "COADM02Y",
+   "COCOM01Y",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSUSR01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 7,
+  "cics_files": [],
+  "calls": [],
+  "xctl": [
+   "CDEMO-ADMIN-OPT-PGMNAME",
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 8
+ },
+ {
+  "program": "COBIL00C",
+  "lines": 572,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COBIL00",
+   "COCOM01Y",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CVACT01Y",
+   "CVACT03Y",
+   "CVTRA05Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 13,
+  "cics_files": [
+   "WS-ACCTDAT-FILE",
+   "WS-CXACAIX-FILE",
+   "WS-TRANSACT-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 16
+ },
+ {
+  "program": "COBSWAIT",
+  "lines": 41,
+  "kind": "batch",
+  "copybooks": [
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [
+   "MVSWAIT"
+  ],
+  "xctl": [],
+  "paragraphs": 0
+ },
+ {
+  "program": "COCRDLIC",
+  "lines": 1459,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COCRDLI",
+   "COCRDSL",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSMSG02Y",
+   "CSUSR01Y",
+   "CVACT02Y",
+   "CVCRD01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 18,
+  "cics_files": [
+   "LIT-CARD-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CCARD-NEXT-PROG",
+   "LIT-MENUPGM"
+  ],
+  "paragraphs": 42
+ },
+ {
+  "program": "COCRDSLC",
+  "lines": 887,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COCRDSL",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSMSG02Y",
+   "CSUSR01Y",
+   "CVACT01Y",
+   "CVACT02Y",
+   "CVACT03Y",
+   "CVCRD01Y",
+   "CVCUS01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 14,
+  "cics_files": [
+   "LIT-CARDFILENAME",
+   "LIT-CARDFILENAME-ACCT-PATH"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 37
+ },
+ {
+  "program": "COCRDUPC",
+  "lines": 1560,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COCRDUP",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSMSG02Y",
+   "CSUSR01Y",
+   "CVACT01Y",
+   "CVACT02Y",
+   "CVACT03Y",
+   "CVCRD01Y",
+   "CVCUS01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 12,
+  "cics_files": [
+   "LIT-CARDFILENAME"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 48
+ },
+ {
+  "program": "COMEN01C",
+  "lines": 308,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COMEN01",
+   "COMEN02Y",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSUSR01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 7,
+  "cics_files": [],
+  "calls": [],
+  "xctl": [
+   "CDEMO-MENU-OPT-PGMNAME",
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 7
+ },
+ {
+  "program": "CORPT00C",
+  "lines": 649,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "CORPT00",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CVTRA05Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 7,
+  "cics_files": [],
+  "calls": [
+   "CSUTLDTC"
+  ],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 10
+ },
+ {
+  "program": "COSGN00C",
+  "lines": 260,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COSGN00",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSUSR01Y",
+   "DFHAID",
+   "DFHATTR",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 10,
+  "cics_files": [
+   "WS-USRSEC-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "COADM01C",
+   "COMEN01C"
+  ],
+  "paragraphs": 6
+ },
+ {
+  "program": "COTRN00C",
+  "lines": 699,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COTRN00",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CVTRA05Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 10,
+  "cics_files": [
+   "WS-TRANSACT-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 16
+ },
+ {
+  "program": "COTRN01C",
+  "lines": 330,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COTRN01",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CVTRA05Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 5,
+  "cics_files": [
+   "WS-TRANSACT-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 9
+ },
+ {
+  "program": "COTRN02C",
+  "lines": 783,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COTRN02",
+   "COTTL01Y",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CVACT01Y",
+   "CVACT03Y",
+   "CVTRA05Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 11,
+  "cics_files": [
+   "WS-CCXREF-FILE",
+   "WS-CXACAIX-FILE",
+   "WS-TRANSACT-FILE"
+  ],
+  "calls": [
+   "CSUTLDTC"
+  ],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 18
+ },
+ {
+  "program": "COUSR00C",
+  "lines": 695,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COTTL01Y",
+   "COUSR00",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSUSR01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 11,
+  "cics_files": [
+   "WS-USRSEC-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 16
+ },
+ {
+  "program": "COUSR01C",
+  "lines": 299,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COTTL01Y",
+   "COUSR01",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSUSR01Y",
+   "DFHAID",
+   "DFHATTR",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 5,
+  "cics_files": [
+   "WS-USRSEC-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 9
+ },
+ {
+  "program": "COUSR02C",
+  "lines": 414,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COTTL01Y",
+   "COUSR02",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSUSR01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 6,
+  "cics_files": [
+   "WS-USRSEC-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 11
+ },
+ {
+  "program": "COUSR03C",
+  "lines": 359,
+  "kind": "online (CICS)",
+  "copybooks": [
+   "COCOM01Y",
+   "COTTL01Y",
+   "COUSR03",
+   "CSDAT01Y",
+   "CSMSG01Y",
+   "CSUSR01Y",
+   "DFHAID",
+   "DFHBMSCA",
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 6,
+  "cics_files": [
+   "WS-USRSEC-FILE"
+  ],
+  "calls": [],
+  "xctl": [
+   "CDEMO-TO-PROGRAM"
+  ],
+  "paragraphs": 11
+ },
+ {
+  "program": "CSUTLDTC",
+  "lines": 157,
+  "kind": "batch",
+  "copybooks": [
+   "OF"
+  ],
+  "files": [],
+  "cics_calls": 0,
+  "cics_files": [],
+  "calls": [],
+  "xctl": [],
+  "paragraphs": 2
+ }
+]

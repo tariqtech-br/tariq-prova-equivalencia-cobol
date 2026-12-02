@@ -1,0 +1,5 @@
+Este repositório usa como sistema de origem uma aplicação de cartões de código aberto
+publicada sob a Licença Apache 2.0 (github.com/aws-samples/aws-mainframe-modernization-carddemo).
+O código COBOL original NÃO é redistribuído aqui: os scripts esperam um clone do projeto original.
+A licença e o aviso originais estão em LICENSE-sistema-original e NOTICE-sistema-original.
+Código novo (pastas legado/, moderno/, ia/): TARIQ TECH, 2026.

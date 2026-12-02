@@ -1,0 +1,32 @@
+{
+ "fonte": "Layouts legados (copybooks CVACT01Y, CVACT03Y, CVTRA01Y, CVTRA05Y, CVTRA06Y) e programa de lançamento diário",
+ "entidades": {
+  "conta": {"descricao": "Conta de cartão de crédito com limites e saldos do ciclo atual.",
+   "campos": {
+    "saldo_atual": "Saldo devedor atual. Toda transação aceita é somada aqui, inclusive pagamentos (negativos).",
+    "limite_credito": "Limite total. Usado na validação de limite (regra R3).",
+    "credito_ciclo": "Soma das compras (valores >= 0) no ciclo atual.",
+    "debito_ciclo": "Soma dos pagamentos/estornos (valores < 0) no ciclo. Guardado NEGATIVO.",
+    "data_expiracao": "Transações com data posterior são rejeitadas (código 103)."}},
+  "cartao": {"descricao": "Liga o número do cartão ao cliente e à conta. É a porta de entrada de toda transação."},
+  "saldo_categoria": {"descricao": "Total acumulado por conta + tipo + categoria de transação. Base para cálculo de juros."},
+  "transacao": {"descricao": "Transação aceita e lançada.", "campos": {"valor": "Positivo = compra. Negativo = pagamento ou estorno."}},
+  "rejeicao": {"descricao": "Transação recusada no lançamento diário, com motivo."}
+ },
+ "regras": {
+  "R1": "Cartão precisa existir no cadastro cartão-conta, senão rejeição 100.",
+  "R2": "A conta do cartão precisa existir, senão rejeição 101.",
+  "R3": "Limite: crédito do ciclo - débito do ciclo + valor <= limite, senão rejeição 102. Atenção: débito é negativo, então pagamentos AUMENTAM o valor usado na conta (comportamento herdado a confirmar com o negócio). Cálculo intermediário com 9 dígitos inteiros e truncamento silencioso.",
+  "R4": "Conta vencida (expiração < data da transação) gera rejeição 103, que SOBRESCREVE a 102.",
+  "R5": "Saldo por categoria é criado automaticamente se não existir.",
+  "R5b": "Ao criar saldo por categoria, a área livre do registro herda o conteúdo do último saldo lido (estado oculto).",
+  "R6": "Valor soma no saldo atual e, pelo sinal, no crédito ou no débito do ciclo.",
+  "R9": "Qualquer rejeição faz o lote terminar com código de retorno 4."
+ },
+ "motivos_rejeicao": {
+  "100": "O número do cartão não foi encontrado no cadastro. Possível cartão digitado errado, cancelado ou fraude.",
+  "101": "O cartão existe, mas aponta para uma conta que não está no cadastro de contas. Indica inconsistência cadastral.",
+  "102": "A transação levaria o uso do ciclo acima do limite de crédito da conta.",
+  "103": "A transação tem data posterior à data de expiração da conta."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "descricao": "Ferramentas que um assistente de IA (qualquer modelo com chamada de ferramentas) usa para responder perguntas de negócio sobre cartões, sem acesso direto ao banco nem a dados pessoais sensíveis.",
+ "ferramentas": [
+  {"nome": "consultar_conta", "descricao": "Situação de uma conta: saldo, limite, uso do ciclo, percentual do limite e saldos por categoria.", "parametros": {"type":"object","properties":{"conta_id":{"type":"integer"}},"required":["conta_id"]}, "chamada": "GET /contas/{conta_id}"},
+  {"nome": "listar_transacoes_conta", "descricao": "Transações lançadas de uma conta, mais recentes primeiro.", "parametros": {"type":"object","properties":{"conta_id":{"type":"integer"},"limite":{"type":"integer","default":50}},"required":["conta_id"]}, "chamada": "GET /contas/{conta_id}/transacoes?limite="},
+  {"nome": "explicar_transacao", "descricao": "Diz se uma transação foi lançada ou rejeitada e, se rejeitada, o motivo em linguagem de negócio e a regra aplicada.", "parametros": {"type":"object","properties":{"transacao_id":{"type":"string"}},"required":["transacao_id"]}, "chamada": "GET /transacoes/{transacao_id}"},
+  {"nome": "listar_rejeicoes", "descricao": "Transações rejeitadas, opcionalmente por motivo (100 cartão inexistente, 101 conta inexistente, 102 limite, 103 conta vencida).", "parametros": {"type":"object","properties":{"motivo":{"type":"integer","enum":[100,101,102,103]},"limite":{"type":"integer","default":50}}}, "chamada": "GET /rejeicoes?motivo=&limite="},
+  {"nome": "resumo_do_lote", "descricao": "Resumo do processamento: lançadas, rejeições por motivo e contas acima de 90% do limite.", "parametros": {"type":"object","properties":{}}, "chamada": "GET /resumo"},
+  {"nome": "dicionario_de_dados", "descricao": "Significado de cada campo e regra de negócio extraída do sistema antigo.", "parametros": {"type":"object","properties":{}}, "chamada": "GET /dicionario"}
+ ],
+ "governanca": ["Somente leitura.", "Sem CPF/documento, data de nascimento ou telefone na camada.", "Toda resposta da IA pode citar a regra (R1..R9) que a sustenta.", "Regras vêm do código legado provado equivalente, não de suposição."]
+}

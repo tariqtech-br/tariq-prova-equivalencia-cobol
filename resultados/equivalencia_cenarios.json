@@ -1,0 +1,752 @@
+[
+ {
+  "cenario": 1,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 164,
+   "100": 14,
+   "103": 28,
+   "102": 85,
+   "101": 9
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 2,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 151,
+   "102": 91,
+   "101": 12,
+   "100": 19,
+   "103": 27
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 3,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 155,
+   "102": 86,
+   "100": 19,
+   "103": 28,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 4,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 147,
+   "101": 11,
+   "102": 102,
+   "103": 28,
+   "100": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 5,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 147,
+   "103": 30,
+   "101": 11,
+   "102": 92,
+   "100": 20
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 6,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 145,
+   "102": 102,
+   "103": 26,
+   "100": 16,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 7,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 153,
+   "100": 18,
+   "102": 91,
+   "103": 27,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 8,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "100": 19,
+   "lançada": 146,
+   "102": 95,
+   "103": 30,
+   "101": 10
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 9,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 142,
+   "100": 27,
+   "103": 26,
+   "102": 93,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 10,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 152,
+   "102": 93,
+   "103": 28,
+   "101": 12,
+   "100": 15
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 11,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "102": 80,
+   "lançada": 165,
+   "103": 27,
+   "100": 16,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 12,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 156,
+   "100": 21,
+   "102": 85,
+   "103": 27,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 13,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 169,
+   "103": 28,
+   "100": 21,
+   "102": 71,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 14,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 147,
+   "102": 97,
+   "103": 29,
+   "100": 16,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 15,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 148,
+   "103": 29,
+   "102": 97,
+   "100": 16,
+   "101": 10
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 16,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 169,
+   "102": 69,
+   "100": 21,
+   "103": 29,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 17,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 152,
+   "101": 10,
+   "103": 28,
+   "102": 88,
+   "100": 22
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 18,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 141,
+   "102": 103,
+   "100": 17,
+   "103": 27,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 19,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 135,
+   "102": 111,
+   "103": 28,
+   "100": 14,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 20,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 166,
+   "103": 28,
+   "102": 78,
+   "100": 17,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 21,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 138,
+   "103": 30,
+   "102": 101,
+   "101": 11,
+   "100": 20
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 22,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 141,
+   "102": 102,
+   "100": 17,
+   "101": 11,
+   "103": 29
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 23,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 150,
+   "102": 91,
+   "103": 27,
+   "100": 22,
+   "101": 10
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 24,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 162,
+   "103": 29,
+   "102": 85,
+   "100": 12,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 25,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 159,
+   "100": 17,
+   "102": 85,
+   "101": 11,
+   "103": 28
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 26,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 153,
+   "102": 90,
+   "103": 27,
+   "101": 11,
+   "100": 19
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 27,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "103": 29,
+   "lançada": 140,
+   "102": 100,
+   "100": 19,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 28,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "102": 86,
+   "lançada": 156,
+   "103": 28,
+   "100": 18,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 29,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 137,
+   "103": 29,
+   "102": 95,
+   "101": 12,
+   "100": 27
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 30,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 151,
+   "102": 100,
+   "100": 9,
+   "101": 11,
+   "103": 29
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 31,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 162,
+   "102": 91,
+   "101": 12,
+   "100": 8,
+   "103": 27
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 32,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "100": 21,
+   "103": 28,
+   "lançada": 158,
+   "102": 82,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 33,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 169,
+   "101": 10,
+   "102": 80,
+   "100": 13,
+   "103": 28
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 34,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "101": 11,
+   "102": 109,
+   "lançada": 140,
+   "103": 29,
+   "100": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 35,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "100": 18,
+   "103": 28,
+   "lançada": 156,
+   "102": 89,
+   "101": 9
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 36,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 154,
+   "101": 10,
+   "102": 87,
+   "103": 30,
+   "100": 19
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 37,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 139,
+   "102": 105,
+   "103": 29,
+   "100": 16,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 38,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "102": 107,
+   "lançada": 132,
+   "100": 24,
+   "101": 12,
+   "103": 25
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 39,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "100": 17,
+   "lançada": 161,
+   "102": 84,
+   "103": 27,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 40,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "102": 84,
+   "lançada": 159,
+   "103": 30,
+   "100": 15,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 41,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 148,
+   "102": 94,
+   "103": 28,
+   "100": 19,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 42,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "100": 17,
+   "lançada": 146,
+   "103": 27,
+   "102": 99,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 43,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 155,
+   "102": 88,
+   "103": 30,
+   "101": 11,
+   "100": 16
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 44,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 140,
+   "103": 28,
+   "100": 24,
+   "102": 98,
+   "101": 10
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 45,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 144,
+   "103": 29,
+   "100": 12,
+   "102": 103,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 46,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 158,
+   "103": 28,
+   "100": 14,
+   "102": 90,
+   "101": 10
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 47,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 158,
+   "102": 89,
+   "100": 13,
+   "103": 28,
+   "101": 12
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 48,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "103": 30,
+   "102": 86,
+   "lançada": 155,
+   "100": 18,
+   "101": 11
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 49,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "lançada": 142,
+   "102": 101,
+   "103": 26,
+   "100": 21,
+   "101": 10
+  },
+  "exemplo": []
+ },
+ {
+  "cenario": 50,
+  "equivalente": true,
+  "divergencias": 0,
+  "rc_legado": "4",
+  "rc_moderno": 4,
+  "resultado": {
+   "100": 17,
+   "lançada": 168,
+   "102": 73,
+   "101": 12,
+   "103": 30
+  },
+  "exemplo": []
+ }
+]
