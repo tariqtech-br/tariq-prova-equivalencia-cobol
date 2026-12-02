@@ -4,7 +4,8 @@ import json, sqlite3, sys, re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 DB = sys.argv[1] if len(sys.argv) > 1 else "carddemo.db"
-DIC = json.load(open(__file__.rsplit("/", 1)[0] + "/dicionario.json"))
+import os
+DIC = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "dicionario.json")))
 
 def q(sql, *a):
     con = sqlite3.connect(DB); con.row_factory = sqlite3.Row

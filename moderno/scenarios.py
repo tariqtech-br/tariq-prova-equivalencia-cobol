@@ -2,8 +2,9 @@
 import os, random, subprocess, json, shutil, sys
 from legacy_format import zoned_encode, fixed
 from decimal import Decimal
-SRC = "/home/claude/carddemo-src/src/app/data/ASCII"
-BASE = "/home/claude/carddemo-case/run/scen"
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.environ.get("ORIGEM_DADOS", os.path.join(HERE, "..", "origem", "app", "data", "ASCII"))
+BASE = os.path.join(HERE, "..", "execucoes", "cenarios")
 def lines(f): return [l.rstrip("\r\n") for l in open(f"{SRC}/{f}", encoding="latin-1")]
 
 def make(seed):
@@ -50,8 +51,8 @@ if __name__ == "__main__":
     N = int(sys.argv[1]); summary = []
     for s in range(1, N+1):
         dd = make(s); root = f"{BASE}/{s:03d}"
-        subprocess.run(["/home/claude/carddemo-case/tools/run_cobol.sh", dd, f"{dd}/dailytran.txt", f"{root}/cobol"], check=True, capture_output=True)
-        subprocess.run(["python3", "run_modern.py", dd, f"{dd}/dailytran.txt", f"{root}/modern"], check=True, capture_output=True)
+        subprocess.run(["bash", os.path.join(HERE, "..", "legado", "run_cobol.sh"), dd, f"{dd}/dailytran.txt", f"{root}/cobol"], check=True, capture_output=True)
+        subprocess.run([sys.executable, os.path.join(HERE, "run_modern.py"), dd, f"{dd}/dailytran.txt", f"{root}/modern"], check=True, capture_output=True)
         from equivalence import compare
         rep = compare(f"{root}/cobol", f"{root}/modern")
         ev = json.load(open(f"{root}/modern/events.json"))
@@ -61,4 +62,4 @@ if __name__ == "__main__":
         mrc = json.load(open(f"{root}/modern/summary.json"))["return_code"]
         summary.append({"cenario": s, "equivalente": rep["equivalente"] and str(mrc) == rc, "divergencias": len(rep["divergencias"]), "rc_legado": rc, "rc_moderno": mrc, "resultado": reasons, "exemplo": rep["divergencias"][:2]})
         print(s, "OK" if summary[-1]["equivalente"] else "DIVERGE", reasons, summary[-1]["exemplo"][:1])
-    json.dump(summary, open("/home/claude/carddemo-case/run/equivalencia_cenarios.json","w"), indent=1, ensure_ascii=False, default=str)
+    json.dump(summary, open(os.path.join(HERE, "..", "execucoes", "equivalencia_cenarios.json"),"w"), indent=1, ensure_ascii=False, default=str)

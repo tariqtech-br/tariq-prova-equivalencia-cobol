@@ -1,0 +1,7 @@
+origem/
+execucoes/
+*.db
+legado/LOADIDX
+legado/DUMPIDX
+legado/CBTRN02C
+__pycache__/
